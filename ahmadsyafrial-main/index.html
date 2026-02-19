@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Syafrial</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<style>
+    html {
+    scroll-behavior: smooth;
+
+}
+
+body {
+    margin: 0;
+    background-image: linear-gradient(to right, #000000, #1e2223);
+}
+
+.nav-header {
+    backdrop-filter: blur(30px);
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    padding-inline-start: 100px;
+    align-items: center;
+    top: 0;
+    position: sticky;
+    box-shadow: 0 0 2px 0 white;
+    z-index: 900;
+}
+
+.label {
+    padding: 0 0 0 0;
+}
+
+.name1 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+.nav-menu {
+    height: 30px;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: -1.1;
+}
+
+.menu {
+    height: 30px;
+    list-style: none;
+    justify-content: center;
+    font-size: 15px;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px 30px 0 30px;
+    transition: 1s ease; 
+    cursor: pointer;
+}
+
+.menu:hover .none:hover{
+    color: #00d9ff;
+    height: 25px;
+    transform: translateY(-5px);
+    transition: 0.3s ease-in-out; 
+    text-shadow: 0 3px 15px #ffffff;
+    
+}
+
+.none {
+    text-decoration: none;
+    color: white;
+    transition: 1s ease; 
+}
+
+.profil {
+    background-image: linear-gradient(to bottom right,#000000, #01323c);
+    padding: 100px 100px 150px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.informasi {
+    color: white;
+    font-family: monospace;
+}
+
+.name-bio {
+    font-size: 40px;
+    color: #0cb6dc;
+    text-shadow: 0 15px 15px #000000;
+}
+
+.icon {
+    display: flex;
+    gap: 20px;
+}
+
+.whatsapp {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    transition: 0.3s; 
+}
+
+.whatsapp:hover {
+    background: linear-gradient(90deg,#0f8ba7, #00d9ff);
+    box-shadow: 0 0 20px#00eeff, 0 0 20px#ffffff, 0 0 20px#00eeff;
+}
+
+.ig {
+    width: 45px;
+    height: 45px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    transition: 0.3s;
+}
+
+.ig:hover {
+    background: linear-gradient(90deg,#0f8ba7, #00d9ff);
+    box-shadow: 0 0 20px#00eeff, 0 0 20px#ffffff, 0 0 20px#00eeff;
+    transform: scale(1,1);
+}
+
+.button-container {
+    display: flex;
+    gap: 20px;
+}
+
+.button1{
+    padding: 10px 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background: linear-gradient(to bottom right,#000000, #01323c);
+    border: 2px solid #00d0ff;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 0, 102, 0);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    transition: 0.3s;
+}
+
+.button2{
+    padding: 10px 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(0, 0, 0);
+    background: linear-gradient(to bottom right,#10a8ca, #00d9ff);
+    border: 2px solid #00d0ff;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    transition: 0.3s;
+    box-shadow: 0 0 20px #00eeff;
+}
+
+.button1:hover {
+    box-shadow: 0 0 20px#00eeff,  0 0 20px#ffffff, 0 0 20px#00eeff;
+    text-shadow: 0 1px 2px#ffffff;
+    border: 2px solid linear-gradient(90deg, #00d0ff, #0f8ba7);
+    color: rgb(255, 255, 255);
+    background: linear-gradient(to bottom right,#000000, #057e96);
+}
+
+.button2:hover {
+    box-shadow: 0 0 20px#00eeff, 0 0 20px#ffffff, 0 0 20px#00eeff;
+    border: 2px solid #03c3ee;
+    background: linear-gradient(to bottom right,#35daff, #70eaff);
+    text-shadow: 0 1px 2px#7b7b7b;
+}
+
+.image {
+    width: 30%;
+    height: 30%;
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    box-shadow: 0px 0px 50px #000000;
+    transition: 1s ease;
+}
+
+.image:hover {
+    transform: scale(1.1);
+    border: 5px solid #00d0ff;
+    box-shadow: 0px 0px 20px #00d0ff, 0px 0px 20px #00d0ff, 0px 0px 20px #00d0ff;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+.image2 {
+    width: 30%;
+    height: 30%;
+    border-radius: 25px;
+    border: 3px solid #ffffff;
+    transition: 1s ease;
+    filter: grayscale(80%);
+}
+
+.image2:hover {
+    filter: grayscale(0%);
+    box-shadow: 0 0 30px #00d0ff;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.about-me {
+    padding: 175px 200px 175px 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to top left, #01323c,#000000, #01323c);
+    gap: 100px;
+}
+
+.about {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.me {
+    color: #00d0ff;
+}
+
+.my-name {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.out-desk {
+    padding: 0 100px 0 100px;
+    width: 80%;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.deskripsi {
+    text-indent: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-skills {
+    padding: 80px 200px 130px 200px;
+    margin: 0;
+    background-image: linear-gradient(90deg, #01323c,#000000, #01323c);
+}
+
+.keahlian {
+    text-align: center;
+    color: #00d0ff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 0 0 15px #0291b1;
+    box-shadow: 5px #00d0ff;
+    font-size: 50px;
+}
+
+.container-bidang {
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    position:relative;
+}
+
+.container-bidang:hover .box-html:not(:hover) {
+    opacity: .7;
+}
+
+.box-html {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(270deg, #001115,#000000);
+    border: 3px solid #0291b1;
+    border-radius: 25px;
+    padding: 30px 0px 20px 0px;
+    box-shadow: 0 15px 15px 0px #000000;
+    transition: 0.5s;
+}
+
+.box-html:hover{
+    box-shadow: 0 15px 15px 0px #00d0ff;
+    transform: rotate(5deg);
+    cursor: default;
+}
+
+.html {
+    width: 80px;
+    margin: 0 0 0 25px;
+}
+
+.sub-html {
+    margin: 20px 50px 0px 30px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.desk-skills {
+    background-color: brown;
+    margin-left: 25px;
+    margin-right: 25px;
+    font-size: 13px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.background {
+    padding: 0 0 47px 0;
+    border-radius: 0 0 25px 25px;
+}
+
+.container-project {
+    padding: 100px 200px 300px 200px;
+    margin: 0;
+    background: radial-gradient(circle, #000000 10%,#01323c );
+}
+
+.card-box-projek {
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    position:relative;
+}
+
+.card {
+    width: 350px;
+    height: 500px;
+    background: linear-gradient(180deg, #070707,#00242b);
+    border-radius: 25px;
+    padding: 0px 0px 20px 0px;
+    box-shadow: 0 3px 2px #000000;
+    border: 1px solid #2c2727;
+    transition: 0.5s;
+}
+
+.card:hover {
+    box-shadow: 0 15px 20px 0 #00d0ff;
+    border: 1px solid #00d0ff;
+    transform: translateY(-20px);
+    cursor: default;
+}
+
+.img-project {
+    width: 350px;
+    height: 220px;
+    border-radius: 25px 25px 0 0;
+}
+
+.sub-project {
+    color: white;
+    padding: 10px 30px 0 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.desk-project {
+    color: rgb(180, 166, 166);
+    padding: 0 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.switch-project {
+    padding: 100px 30px 0 30px;
+    display: flex;
+    gap: 5px;
+}
+
+.switch-project1 {
+    width: 60px;
+    height: 25px;
+    padding: 2px 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #309bb1;
+    background: linear-gradient(to bottom right,#000000, #01323c);
+    border: 1px solid #004a5a;
+    border-radius: 25px;
+    box-shadow: 0 3px 15px #000000;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    transition: 0.1s;
+    justify-content: center;
+}
+
+.button-project {
+    padding: 10px 30px 0 30px;
+    display: flex;
+    gap: 10px;
+}
+
+.button-project1{
+    padding: 7px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #309bb1;
+    background: linear-gradient(to bottom right,#000000, #01323c);
+    border: 1px solid #004a5a;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 3px 15px #000000;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    transition: 0.3s;
+    justify-content: center;
+}
+
+.button-project1:hover {
+    border: 1px solid #00d0ff;
+    color: rgb(255, 255, 255);
+    background: linear-gradient(to bottom right, #004a59,#00c1e8, #008aa5);
+}
+
+.container-prestasi {
+    padding: 100px 100px 300px 100px;
+    margin: 0;
+    background-image: linear-gradient(to top right, #01323c,#000000, #01323c);
+}
+
+.card-box-prestasi {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    position:relative;
+}
+
+.card-prestasi {
+    margin: 25px 0;
+    position: relative;
+    width: 500px;
+    height: 350px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    box-shadow: 10px 20px 30px rgba(0, 0, 0, 0.7);
+}
+ .card-prestasi img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     transition: transform 0.5s ease;
+ }
+
+ .overlay .inside-overlay {
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: linear-gradient(90deg, #01d5ff,#1e6a79, #00d5ff);
+     color: white;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     opacity: 0;
+     transition: opacity 0.5s ease;
+    }
+    .overlay .overlay-text {
+        transform: translateY(-275px);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        line-height: 0.1;
+        color: #fff;
+        opacity: 0;
+        transition: opacity 0.5s ease;
+ }
+
+ .card-prestasi:hover img {
+     transform: scale(1.1);
+ }
+
+ .card-prestasi:hover .overlay .inside-overlay {
+     opacity: 50%;
+ }
+                
+ .card-prestasi:hover .overlay .overlay-text {
+     opacity: 1;
+ }
+
+ .container-kontak {
+    padding: 100px 100px 300px 100px;
+    margin: 0;
+    background-image: linear-gradient(to top right, #01323c,#000000, #005464);
+}
+.box-kontak {
+    display: flex;
+    justify-content: space-between;
+}
+
+        .left {
+        width: 40%;
+        line-height: 1.8;
+        }
+        .left i {
+        color: red;
+        margin-right: 10px;
+        }
+        .socials i {
+        font-size: 24px;
+        margin-right: 15px;
+        cursor: pointer;
+        }
+        .right-kontak {
+        width: 45%;
+        }
+        .right-kontak input, .right-kontak textarea {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        background: rgba(255, 0, 0, 0.1);
+        border: 1px solid red;
+        color: white;
+        border-radius: 6px;
+        }
+        button {
+        padding: 12px 25px;
+        background: red;
+        border: none;
+        color: white;
+        font-weight: bold;
+        border-radius: 6px;
+        cursor: pointer;
+        }
+</style>
+<body>
+
+    <!-- Navigasi -->
+    <div class="nav-header">
+        <div class="label">
+            <h1><span class="name1">Portofolio</h1>
+        </div>
+
+        <nav class="navigasi">
+            <ul class="nav-menu">
+                <li class="menu"><a class="none" href="#">Home</a></li>
+                <li class="menu"><a class="none" href="#tentang-saya">About</a></li>
+                <li class="menu"><a class="none" href="#keahlian">Skills</a></li>
+                <li class="menu"><a class="none" href="#projek">Project</a></li>
+                <li class="menu"><a class="none" href="#prestasi">Prestasi</a></li>
+                <li class="menu"><a class="none" href="#kontak">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- BIO -->
+    <section class="flex" id="#">
+        <div class="profil">
+            <div class="bio">
+                <h1 class="informasi">Hello, It's Me<br><span class="name-bio">Ahmad Syafrial Nizar
+                    </span><br>And I'am beginner Front-End Developer</h1>
+                <div class="icon">
+                    <a href="https://wa.me//+62895386137570">
+                        <img src="img/Logo_Whatsapp_Hitam__Logo_WA__Logo_WA_PNG__Logo_Whatsapp_Transparan-removebg-preview.png"
+                            class="whatsapp">
+                    </a>
+
+                    <a href="https://www.instagram.com/syanizarr?igsh=MW42NHJzeXBjb2JpMA==">
+                        <img src="img/png-clipart-computer-icons-white-instagram-icon-text-logo-thumbnail-removebg-preview.png"
+                            class="ig">
+                    </a>
+
+                    <a href="">
+                        <img src="img/3073768-removebg-preview.png" class="whatsapp">
+                    </a>
+
+                    <a href="">
+                        <img src="img/download__1_-removebg-preview.png" class="whatsapp">
+                    </a>
+                </div>
+                <br>
+                <div class="button-container">
+                    <button class="button1">Download CV</button>
+                    <button class="button2">Contact Me</button>
+                </div>
+            </div>
+
+            <img src="img/WhatsApp Image 2025-09-17 at 07.14.08 (1).jpeg" class="image">
+        </div>
+    </section>
+
+    <!-- about-me -->
+    <section id="tentang-saya" class="about-me">
+        <img src="img/WhatsApp Image 2025-09-17 at 07.14.11.jpeg" class="image2">
+
+        <div class="out-desk">
+            <h1 class="about">About <span class="me">Me</span></h1>
+            <h5 class="my-name">Ahmad Syafrial Nizar</h5>
+            <p class="deskripsi">Saya seorang pelajar jurusan Rekaya Perangkat Lunak yang sedang sekolah di SMKN 1
+                Surabaya dan berusia 16 tahun dengan hasrat yang mendalam terhadap teknologi informasi.
+                Saya terpesona oleh bagaimana teknologi mengubah hidup kita dan berkomitmen untuk menjadi bagian dari
+                perubahan tersebut.
+                Saya memiliki keahlian di bidang pemrograman. Selain itu, saya juga seorang pengembang front-end,
+                menguasai HTML, dan CSS.
+                Saya senang membuat situs web yang menarik, menggabungkan fungsionalitas dengan desain estetika. Selain
+                itu, saya tertarik dengan desain grafis, tempat saya mengekspresikan kreativitas saya.
+                Saya percaya bahwa teknologi dan seni dapat bersinergi untuk menciptakan pengalaman yang luar biasa.
+                Saya berharap dapat berkontribusi pada proyek-proyek yang berdampak dan terus belajar di bidang ini.</p>
+        </div>
+    </section>
+
+    <!-- skills -->
+    <section id="keahlian" class="container-skills">
+        <h1 class="keahlian">Keahlian</h1>
+
+        <div class="container-bidang">
+
+            <div class="box-html">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                    class="html">
+                <h3 class="sub-html">HTML</h3>
+                <p class="desk-skills">babfibgdb</p>
+            </div>
+
+            <div class="box-html">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                    class="html">
+                <h3 class="sub-html">CSS</h3>
+                <p></p>
+            </div>
+
+            <div class="box-html">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                    class="html">
+                <h3 class="sub-html">Java Script</h3>
+                <p></p>
+            </div>
+        </div>
+        <div class="container-bidang">
+            <div class="box-html">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c++/c++-original.svg" class="html">
+
+                <h3 class="sub-html">CSS</h3>
+                <p></p>
+            </div>
+
+            <div class="box-html">
+                <img src="img/css-removebg-preview.png" class="html">
+                <h3 class="sub-html">CSS</h3>
+                <p></p>
+            </div>
+
+            <div class="box-html">
+                <img src="img/css-removebg-preview.png" class="html">
+                <h3 class="sub-html">CSS</h3>
+                <p></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- project -->
+    <section id="projek" class="container-project">
+        <h1 class="keahlian">Projek</h1>
+
+        <div class="card-box-projek">
+            <div class="card">
+                <img src="img/WhatsApp Image 2025-09-17 at 07.14.11.jpeg" class="img-project">
+                <h3 class="sub-project">PORTOFOLIO</h3>
+                <p class="desk-project">This is my Portofolio </p>
+                <div class="switch-project">
+                    <button class="switch-project1">HTML</button>
+                    <button class="switch-project1">CSS</button>
+                    <button class="switch-project1">JS</button>
+                </div>
+                <div class="button-project">
+                    <button class="button-project1">Live Demo</button>
+                    <button class="button-project1">Contact Me</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="" class="img-project">
+                <h3 class="sub-project">Project</h3>
+                <p class="desk-project">babfibgdb</p>
+                <div class="switch-project">
+                    <button class="switch-project1">HTML</button>
+                    <button class="switch-project1">CSS</button>
+                    <button class="switch-project1">JS</button>
+                </div>
+                <div class="button-project">
+                    <button class="button-project1">Live Demo</button>
+                    <button class="button-project1">Contact Me</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="" class="img-project">
+                <h3 class="sub-project">HTML</h3>
+                <p class="desk-project">babfibgdb</p>
+                <div class="switch-project">
+                    <button class="switch-project1">HTML</button>
+                    <button class="switch-project1">CSS</button>
+                    <button class="switch-project1">JS</button>
+                </div>
+                <div class="button-project">
+                    <button class="button-project1">Live Demo</button>
+                    <button class="button-project1">Contact Me</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- prestasi -->
+    <section id="prestasi" class="container-prestasi">
+        <h1 class="keahlian">Prestasi</h1>
+
+        <div class="card-box-prestasi"> 
+            <div class="card-prestasi">
+                <img src="/img/WhatsApp Image 2025-09-17 at 07.14.11.jpeg" width="600px" height="350px" alt="sample">
+                <div class="overlay">
+                    <div class="inside-overlay">
+                        
+                    </div>
+                    <div class="overlay-text">
+                        <h1>Image</h1>
+                        <h3>desk</h3>
+                        <button class="button-project1">Live Demo</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card-prestasi">
+                <img src="/img/WhatsApp Image 2025-09-17 at 07.14.11.jpeg" width="600px" height="350px" alt="sample">
+                <div class="overlay">
+                    <div class="inside-overlay">
+                        
+                    </div>
+                    <div class="overlay-text">
+                        <h1>Image</h1>
+                        <h3>desk</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card-box-prestasi"> 
+            <div class="card-prestasi">
+                <img src="/img/WhatsApp Image 2025-09-17 at 07.14.11.jpeg" width="600px" height="350px" alt="sample">
+                <div class="overlay">
+                    <div class="inside-overlay">
+                        
+                    </div>
+                    <div class="overlay-text">
+                        <h1>Image</h1>
+                        <h3>desk</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="card-prestasi">
+                <img src="/img/WhatsApp Image 2025-09-17 at 07.14.11.jpeg" width="600px" height="350px" alt="sample">
+                <div class="overlay">
+                    <div class="inside-overlay">
+                        
+                    </div>
+                    <div class="overlay-text">
+                        <h1>Image</h1>
+                        <h3>desk</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact -->
+    <section id="kontak" class="container-kontak">
+        <h1 class="keahlian">Prestasi</h1>
+        <div class="box-kontak">
+            <div class="left-kontak">
+            <p>Let's collaborate! I am always open to discussing exciting projects and new opportunities.
+                <p><i>📧</i> gustomerdev@gmail.com</p>
+                <p><i>📞</i> +62 857-2223-3126</p>
+                <p><i>📍</i> Sumedang, Jawa Barat</p>
+            </div>
+        
+            <div class="right-kontak">
+                <input type="text" placeholder="Your Name" />
+                <input type="email" placeholder="Your Email" />
+                <textarea placeholder="Your Message" rows="5"></textarea>
+                <button>SEND MESSAGE</button>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
